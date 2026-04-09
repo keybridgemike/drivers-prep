@@ -1,0 +1,38 @@
+.practice-test-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #c084fc;
+  margin-bottom: 16px;
+}
+
+.practice-topic-tag {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 500;
+  color: #888;
+  background: rgba(255,255,255,0.05);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.quiz-score-live {
+  font-size: 14px;
+  color: #818cf8;
+  font-weight: 600;
+}
+
+.review-topic-group {
+  margin-bottom: 16px;
+}
+
+.review-topic-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #a0a0b0;
+  margin-bottom: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}

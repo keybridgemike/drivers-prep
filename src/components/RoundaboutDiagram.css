@@ -1,0 +1,25 @@
+.roundabout-wrapper {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid rgba(255,255,255,0.06);
+  text-align: center;
+}
+
+.roundabout-svg {
+  max-width: 300px;
+  margin: 0 auto;
+  display: block;
+}
+
+.roundabout-caption {
+  font-size: 13px;
+  color: #aaa;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.roundabout-caption strong {
+  color: #818cf8;
+}

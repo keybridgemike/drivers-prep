@@ -1,0 +1,111 @@
+.traffic-signal-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.traffic-signal {
+  filter: drop-shadow(0 4px 16px rgba(0,0,0,0.5));
+}
+
+.signal-pole {
+  background: linear-gradient(to bottom, #444, #333);
+  border-radius: 2px;
+}
+
+.signal-light {
+  transition: all 0.3s ease;
+}
+
+.signal-light.off {
+  opacity: 0.15;
+}
+
+.signal-light.red.on {
+  fill: #ff0000;
+  filter: drop-shadow(0 0 12px rgba(255,0,0,0.7));
+}
+
+.signal-light.red.off {
+  fill: #440000;
+}
+
+.signal-light.yellow.on {
+  fill: #ffcc00;
+  filter: drop-shadow(0 0 12px rgba(255,204,0,0.7));
+}
+
+.signal-light.yellow.off {
+  fill: #443800;
+}
+
+.signal-light.green.on {
+  fill: #00dd00;
+  filter: drop-shadow(0 0 12px rgba(0,221,0,0.7));
+}
+
+.signal-light.green.off {
+  fill: #003300;
+}
+
+.signal-light.flashing {
+  animation: none; /* handled by state toggle */
+}
+
+.signal-label {
+  font-size: 11px;
+  color: #888;
+  text-align: center;
+  line-height: 1.3;
+  margin-top: 4px;
+}
+
+/* Showcase layout */
+.signal-showcase {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 16px;
+  margin: 16px 0;
+}
+
+.signal-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Cycling demo */
+.cycling-demo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 24px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 16px;
+  margin: 16px 0;
+}
+
+.cycling-demo-label {
+  font-size: 14px;
+  color: #818cf8;
+  font-weight: 600;
+}
+
+/* Dark signal X */
+.dark-signal {
+  opacity: 0.7;
+}
+
+@media (max-width: 640px) {
+  .signal-showcase {
+    gap: 12px;
+    padding: 12px;
+  }
+}

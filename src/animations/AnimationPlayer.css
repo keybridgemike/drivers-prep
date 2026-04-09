@@ -1,0 +1,167 @@
+.anim-player {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0a0a14;
+  border: 1px solid rgba(255,255,255,0.08);
+  margin: 20px 0;
+}
+
+.anim-title {
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #c084fc;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.02);
+}
+
+.anim-stage {
+  position: relative;
+  background: #0a0a14;
+}
+
+.anim-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.anim-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.2s;
+}
+
+.anim-overlay:hover {
+  background: rgba(0,0,0,0.4);
+}
+
+.anim-play-big {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(129, 140, 248, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #fff;
+  padding-left: 4px;
+  transition: transform 0.2s;
+}
+
+.anim-overlay:hover .anim-play-big {
+  transform: scale(1.1);
+}
+
+.anim-play-text {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Caption */
+.anim-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 20px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+  color: #f0f0f0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  animation: captionFadeIn 0.4s ease-out;
+  pointer-events: none;
+}
+
+@keyframes captionFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Controls */
+.anim-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.03);
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.anim-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.08);
+  color: #ccc;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  flex-shrink: 0;
+}
+
+.anim-btn:hover:not(:disabled) {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.anim-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.anim-progress-bar {
+  flex: 1;
+  height: 6px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+  cursor: pointer;
+  position: relative;
+  overflow: visible;
+}
+
+.anim-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #818cf8, #c084fc);
+  border-radius: 3px;
+  transition: width 0.1s linear;
+}
+
+.anim-frame-marker {
+  position: absolute;
+  top: -2px;
+  width: 2px;
+  height: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 1px;
+  transform: translateX(-1px);
+}
+
+.anim-counter {
+  font-size: 11px;
+  color: #666;
+  min-width: 32px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .anim-caption {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}

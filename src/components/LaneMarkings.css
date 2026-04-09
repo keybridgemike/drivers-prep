@@ -1,0 +1,15 @@
+.lane-diagram-wrapper {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+  padding: 16px;
+  margin: 16px 0;
+  border: 1px solid rgba(255,255,255,0.06);
+  text-align: center;
+}
+
+.lane-diagram-svg {
+  max-width: 500px;
+  width: 100%;
+  display: block;
+  margin: 0 auto;
+}

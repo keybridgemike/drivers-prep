@@ -1,0 +1,59 @@
+.sign-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+  margin: 16px 0;
+}
+
+.sign-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 12px;
+  min-width: 100px;
+  transition: all 0.2s;
+}
+
+.sign-card:hover {
+  background: rgba(255,255,255,0.06);
+  transform: translateY(-4px);
+  border-color: rgba(255,255,255,0.12);
+}
+
+.sign-info {
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+  line-height: 1.3;
+}
+
+.sign-info strong {
+  display: block;
+  color: #ddd;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.speed-gallery .sign-card {
+  min-width: 80px;
+}
+
+@media (max-width: 640px) {
+  .sign-gallery {
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .sign-card {
+    min-width: 80px;
+    padding: 8px;
+  }
+}
